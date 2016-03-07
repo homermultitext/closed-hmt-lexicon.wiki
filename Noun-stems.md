@@ -8,7 +8,7 @@ The first line of a noun stem file should be:
 
 Valid values for each column are as follows.
 
-## Stem URN
+- [stem URN](Noun-stem-URNs)
 
 ## Lexical entity
 
