@@ -26,7 +26,7 @@ The format of`.csv` files for infectional patterns is determined by the form of 
 
 How to edit `.csv` files for:
 
-- noun inflection (`gender-case-number` analysis)
+- [noun inflection](Noun-inflection) (`gender-case-number` analysis)
 - adjective inflection  (`gender-case-number-degree` analysis)
 - adverb inflection (`degree` analysis)
 - indeclinable forms (`indeclinable` analysis)
