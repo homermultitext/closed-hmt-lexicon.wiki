@@ -15,6 +15,6 @@ Valid values for each column are as follows.
 
 ## Inflectional Class
 
-## Accent
+- [persistent accent](Persistent-accent)
 
 ## Other tags
