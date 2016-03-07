@@ -10,9 +10,8 @@ Valid values for each column are as follows.
 
 - [stem URN](Noun-stem-URNs)
 - [lexical entity URN](Lexical-entity-URNs)
-- stem string
-
-## Gender
+- [stem string](Stem-strings)
+- [values for gender](Gender-values)
 
 ## Inflectional Class
 
