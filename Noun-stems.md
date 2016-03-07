@@ -1,0 +1,2 @@
+StemUrn,LexicalEntity,Stem,Gender,InflClass,Accent,Tags
+
