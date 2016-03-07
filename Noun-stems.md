@@ -12,9 +12,7 @@ Valid values for each column are as follows.
 - [lexical entity URN](Lexical-entity-URNs)
 - [stem string](Stem-strings)
 - [values for gender](Gender-values)
-
-## Inflectional Class
-
+- [inflectional class](Noun-class)
 - [persistent accent](Persistent-accent)
 
 ## Other tags
