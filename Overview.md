@@ -8,7 +8,14 @@ The Kanōnes parsing system supports multiple orthographic systems for encoding 
 
 
 
+## Citable data
 
+When Kanōnes analyzes a Greek string, it identifies the following objects by URN values:
+
+- the morphological stem
+- the inflectional pattern or rule ("ending")
+- the lexical entity
+- 
 
 ## Morphological Stems
 
