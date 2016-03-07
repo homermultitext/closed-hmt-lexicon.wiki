@@ -12,7 +12,7 @@ The Kanōnes parsing system supports multiple orthographic systems for encoding 
 
 When Kanōnes analyzes a Greek string, it expresses the result with two URNs:
 
-- the grammatical form. Each possible form is identified by a URN in the `urn:cite:morph:form` collection  (e.g., "masculine, nominative, singular" is `urn:cite:morph:form.no000`)
+- the grammatical form. Each possible form is identified by a URN in the predefined collection `urn:cite:morph:form`  (e.g., "masculine, nominative, singular" is `urn:cite:morph:form.no000`)
 - the lexical entity (the "dictionary word")
 
 In addition, Kanōnes includes two further URNs that explain the logic of the analysis:
@@ -20,9 +20,9 @@ In addition, Kanōnes includes two further URNs that explain the logic of the an
 - the morphological stem  
 - the inflectional pattern or rule ("ending")
 
+The URNs for lexical entities, morphological stems, and inflectional patterns are not predefined:  they are drawn from the morphological stem and inflectional pattern `.csv` files managed in this repository.  (Note that the morphological stem records will include a unique URN for each stem, plus a URN for the lexical entity the stem belongs to.)
 
-
-
+Kanōnes supports an abbreviated form of URN reference using only the `collection.object` (right most components) of the URN.  To make this possible, you must add an entry for each collection you cite in a registry giving the full CITE URN for the collection.
 
 ## Morphological Stems
 
