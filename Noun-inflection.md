@@ -10,7 +10,7 @@ Example of a valid row in a noun inflection table:
 
     nouninfl.h_hs1,<h_hs>,h,fem,nom,sg
 
-Valid values for each column are as follows.
+Valid values for each column are as follows:
 
 - [rule URN](Noun-inflection-URNs)
 - [noun inflection class](Noun-class)
