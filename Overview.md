@@ -24,4 +24,15 @@ How to edit `.csv` files for:
 The format of`.csv` files for infectional patterns is determined by the form of analysis that applies to that ending.  Inflectional patterns for "noun" are analyzed by the pattern `gender-case-number`, for example, while "adjectives" are analyzed by the pattern `gender-case-number-degree`.
 
 
+How to edit `.csv` files for:
 
+- noun inflection
+- adjective inflection
+- adverb inflection
+- indeclinable forms
+- verbal inflection:
+    - conjugated verb forms
+    - infinitive verb forms
+    - participial verb forms
+    - verbal adjective forms
+- 
