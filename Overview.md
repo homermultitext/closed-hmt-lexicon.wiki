@@ -12,10 +12,12 @@ The Kanōnes parsing system supports multiple orthographic systems for encoding 
 
 When Kanōnes analyzes a Greek string, it identifies the following objects by URN values:
 
+
+- the grammatical form. Each possible form is identified by a URN in the `urn:cite:morph:form` collection  (e.g., "masculine, nominative, singular" is `urn:cite:morph:form.no000`)
+
+- the lexical entity
 - the morphological stem
 - the inflectional pattern or rule ("ending")
-- the lexical entity
-- 
 
 ## Morphological Stems
 
