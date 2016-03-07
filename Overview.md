@@ -1,6 +1,6 @@
 # Overview
 
-In this repository, we're maintaining morphological data sets that can be used by the Kanōnes parsing system to analyze the text of HMT project editions.
+In the `hmt-lexicon` repository, we're maintaining morphological data sets that can be used by the Kanōnes parsing system to analyze the text of HMT project editions.
 
 
 We need to work with two distinct kinds of data: **morphological stems**, and **inflectional patterns** ("endings").  Both sets of data can be kept in simple `.csv` files.
