@@ -13,5 +13,5 @@ Valid values for each column are as follows.
 - [ending](Inflection-strings)
 - [gender](Gender-values)
 - [case](Case-values)
-- number
+- [number](Number-values)
 
