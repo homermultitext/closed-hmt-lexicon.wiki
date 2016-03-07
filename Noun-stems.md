@@ -14,5 +14,5 @@ Valid values for each column are as follows.
 1. [values for gender](Gender-values)
 1. [inflectional class](Noun-class)
 1. [persistent accent](Persistent-accent)
-1. other tags
+1. [other tags](Optional-tags)
 
