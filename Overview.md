@@ -2,7 +2,7 @@
 
 In the `hmt-lexicon` repository, we're maintaining morphological data sets that can be used by the Kanōnes parsing system to analyze the text of HMT project editions.  Any HMT editors can post an issue in this repository's issue tracker when the system fails to parse a form they believe to be valid.  The team managing the HMT lexicon repository is responsible for addressing those issues.
 
-We need to work with two distinct kinds of data: **morphological stems**, and **inflectional patterns** ("endings").  Both sets of data can be kept in simple `.csv` files.
+Kanōnes works with two distinct kinds of data: **morphological stems**, and **inflectional patterns** ("endings").  Both sets of data can be kept in simple `.csv` files.
 
 The Kanōnes parsing system supports multiple orthographic systems for encoding Greek.  The HMT project is using the  conventional orthography of printed literary Greek, encoded in an ASCII-only representation, [documented here](http://neelsmith.github.io/greeklang/basics/specs/orthography/AsciiXlit.html).
 
