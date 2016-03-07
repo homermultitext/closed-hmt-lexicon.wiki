@@ -26,13 +26,12 @@ The format of`.csv` files for infectional patterns is determined by the form of 
 
 How to edit `.csv` files for:
 
-- noun inflection
-- adjective inflection
-- adverb inflection
-- indeclinable forms
+- noun inflection (`gender-case-number` analysis)
+- adjective inflection  (`gender-case-number-degree` analysis)
+- adverb inflection (`degree` analysis)
+- indeclinable forms (`indeclinable` analysis)
 - verbal inflection:
-    - conjugated verb forms
-    - infinitive verb forms
-    - participial verb forms
-    - verbal adjective forms
-- 
+    - conjugated verb forms (`person-number-tense-mood-voice` analysis)
+    - infinitive verb forms  (`tense-voice` analysis)
+    - participial verb forms  (`gender-case-number-tense-voice` analysis)
+    - verbal adjective forms (`gender-case-number` analysis)
