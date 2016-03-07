@@ -8,9 +8,9 @@ The first line of a noun stem file should be:
 
 Valid values for each column are as follows.
 
-## Rule URN
-
-## Inflection Class
+- [rule URN](Noun-inflection-URNs)
+- [noun inflection class](Noun-class)
+- 
 
 ## Ending
 
