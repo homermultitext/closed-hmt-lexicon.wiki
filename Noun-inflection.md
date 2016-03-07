@@ -12,6 +12,6 @@ Valid values for each column are as follows.
 - [noun inflection class](Noun-class)
 - [ending](Inflection-strings)
 - [gender](Gender-values)
-
-## Case
+- [case](Case-values)
+- number
 
