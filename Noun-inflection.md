@@ -10,11 +10,8 @@ Valid values for each column are as follows.
 
 - [rule URN](Noun-inflection-URNs)
 - [noun inflection class](Noun-class)
-- 
-
-## Ending
-
-## Gender
+- [ending](Inflection-strings)
+- [gender](Gender-values)
 
 ## Case
 
