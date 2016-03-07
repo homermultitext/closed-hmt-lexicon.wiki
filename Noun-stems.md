@@ -8,11 +8,11 @@ The first line of a noun stem file should be:
 
 Valid values for each column are as follows.
 
-- [stem URN](Noun-stem-URNs)
-- [lexical entity URN](Lexical-entity-URNs)
-- [stem string](Stem-strings)
-- [values for gender](Gender-values)
-- [inflectional class](Noun-class)
-- [persistent accent](Persistent-accent)
+1. [stem URN](Noun-stem-URNs)
+1. [lexical entity URN](Lexical-entity-URNs)
+1. [stem string](Stem-strings)
+1. [values for gender](Gender-values)
+1. [inflectional class](Noun-class)
+1. [persistent accent](Persistent-accent)
+1. other tags
 
-## Other tags
