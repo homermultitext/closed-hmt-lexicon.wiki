@@ -10,14 +10,18 @@ The Kanōnes parsing system supports multiple orthographic systems for encoding 
 
 ## Morphological Stems
 
-Morphological stems are organized in categories roughly corresponding to traditional designation of part of speech.  More precisely, each category is defined by a unique set of properties (the columns in a `.csv` file).  "Adjectives", for example, must include an indication of what syllable the accent persists on, while verb stems do not.  In addition to persistent accent, "Nouns" must include a gender.
+Morphological stems are organized in categories roughly corresponding to traditional designation of part of speech.  More precisely, each category is defined by a unique set of properties (the columns in a `.csv` file).  "Adjectives", for example, must include an indication of what syllable the accent persists on, while verb stems do not, while "Nouns", in addition to persistent accent,  must include a gender.
 
+How to edit `.csv` files for:
 
-- How to edit `.csv` files for [noun stems](Noun-stems)
+-  [noun stems](Noun-stems)
+- adjective stems
+- verb stems
+- indeclinable forms
 
 ## Inflectional patterns
 
-:  more precisely, they are organized by the form of analysis that applies to the stem.  We will begin by working on "noun" patterns:  more precisely, stems that are analyzed by the pattern `gender-case-number`.  (Note that this pattern differs from "adjectives", which are analyzed by the pattern `gender-case-number-degree`.)
+The format of`.csv` files for infectional patterns is determined by the form of analysis that applies to that ending.  Inflectional patterns for "noun" are analyzed by the pattern `gender-case-number`, for example, while "adjectives" are analyzed by the pattern `gender-case-number-degree`.
 
 
 
