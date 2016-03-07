@@ -1,6 +1,9 @@
 # Overview
 
-We need to maintain HMT files for two kinds of data: **morphological stems**, and for **inflectional patterns**.  Both kinds of data can be maintained in `.csv` files.
+In this repository, we're maintaining morphological data sets that can be used by the Kanōnes parsing system to analyze the text of HMT project editions.
+
+
+We need to work with two distinct kinds of data: **morphological stems**, and **inflectional patterns** ("endings").  Both sets of data can be kept in simple `.csv` files.
 
 The Kanōnes parsing system supports multiple orthographic systems for encoding Greek.  The HMT project is using the  conventional orthography of printed literary Greek, encoded in an ASCII-only representation, [documented here](http://neelsmith.github.io/greeklang/basics/specs/orthography/AsciiXlit.html).
 
