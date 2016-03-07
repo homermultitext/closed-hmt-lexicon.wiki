@@ -1,6 +1,6 @@
 # Overview
 
-In the `hmt-lexicon` repository, we're maintaining morphological data sets that can be used by the Kanōnes parsing system to analyze the text of HMT project editions.  Any HMT editors can post issues in this repository's issue tracker when the system fails to parse a form they believe to be valid.  The team managing the HMT lexicon repository is responsible for addressing those issues.
+In the `hmt-lexicon` repository, we're maintaining morphological data sets that can be used by the Kanōnes parsing system to analyze the morphology of all tokens in HMT project editions.  Any HMT editors can post issues in this repository's issue tracker when the system fails to parse a form they believe to be valid.  The team managing the HMT lexicon repository is responsible for addressing those issues.
 
 Kanōnes works with two distinct kinds of data: **morphological stems**, and **inflectional patterns** ("endings").  Both sets of data can be kept in simple `.csv` files.
 
