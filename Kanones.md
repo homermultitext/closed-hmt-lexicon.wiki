@@ -38,4 +38,7 @@ This compiles a *finite state transducer* (or, FST), in `build/greek/greek.a`.
 
     fst-mor build/greek/greek.a
 
-and enter forms to test.
+and enter unaccented forms to test out the FST.
+
+We need to define a regular method for testing fully accented forms.
+
