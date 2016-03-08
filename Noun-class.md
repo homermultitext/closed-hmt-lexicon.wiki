@@ -4,6 +4,7 @@ Noun stems belong to one of the following inflectional classes:
 
 - a_hs (ex: θάλαττα)
 - h_hs (ex: φυγή)
+- a_as_long (ex: χώρα)
 
 ## Second declension nouns
 
@@ -13,7 +14,7 @@ Noun stems belong to one of the following inflectional classes:
 
 ## Tagged in morpheus, not yet classified
 
-- a_as
+
 - as_ou
 - c_gos
 - c_kos
