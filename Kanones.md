@@ -1,6 +1,8 @@
 ## Overview
 
-Put data for stems and inflectional rules in the appropriate directory, compile a parser for that data set, and run it.
+1. Put data for stems and inflectional rules in the appropriate directory
+1. Compile a parser for that data set.
+1. Run the parser and test it.
 
 Within your VM, Kanōnes is located at `/vagrant/greeklang/morphology`, so before doing anything else, open a terminal and
 
@@ -9,7 +11,24 @@ Within your VM, Kanōnes is located at `/vagrant/greeklang/morphology`, so befor
 
     
 
-### Add data 
+### 1. Add data 
 Within the `data` directory, you can add data for one or more orthographic systems.  For HMT, we're using the standard modern system identified simply as "greek", so we'll be adding data to `data/greek`.  Within `/vagrant/greeklang/morphology/data/greek`, Kanōnes expects files to be organized in directories as [summarized here](https://github.com/homermultitext/hmt-lexicon/wiki/File-system-organization).
 
 Files with morphological stems go in the appropriate subdirectory of `data/greek/stems-csv`;  files with inflectional rules go in the sudirectory of `data/greek/rules-csv`.
+
+
+### 2. Compile the parser
+
+From the `/vagrant/greeklang/morphology` directory, run
+
+   gradle fst
+
+This compiles a *finite state transducer* (or, FST), in `build/greek/greek.a`.
+
+### 3. Test it
+
+`fst-mor` is a utility that runs a morphological FST, and lets you interactively supply forms to analyze.  Run
+
+    fst-mor build/greek/greek.a
+
+and enter forms to test.
