@@ -21,7 +21,9 @@ Files with morphological stems go in the appropriate subdirectory of `data/greek
 
 From the `/vagrant/greeklang/morphology` directory, run
 
-   gradle fst
+    gradle clean
+    gradle buildStems   
+    gradle fst
 
 This compiles a *finite state transducer* (or, FST), in `build/greek/greek.a`.
 
