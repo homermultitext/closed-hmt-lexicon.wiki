@@ -1,5 +1,14 @@
 Noun stems belong to one of the following inflectional classes:
 
+## First declension nouns
+
+## Second declension nouns
+
+
+## Third declension nouns
+
+
+## Tagged in morpheus, not yet classified
 
 - a_as
 - a_hs
