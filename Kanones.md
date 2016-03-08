@@ -25,6 +25,11 @@ From the `/vagrant/greeklang/morphology` directory, run
     gradle buildStems   
     gradle fst
 
+Alternatively, you can run these sequentially in a single line like this:
+
+    gradle clean && gradle buildStems && gradle fst
+
+
 This compiles a *finite state transducer* (or, FST), in `build/greek/greek.a`.
 
 ### 3. Test it
