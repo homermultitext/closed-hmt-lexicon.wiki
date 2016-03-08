@@ -14,14 +14,12 @@ Noun stems belong to one of the following inflectional classes:
 ## Tagged in morpheus, not yet classified
 
 - a_as
-
 - as_ou
 - c_gos
 - c_kos
 - c_ktos
 - eus_ews
 - gc_ggos
-
 - hs_eos
 - hs_ou
 - is_ews
