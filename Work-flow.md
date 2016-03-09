@@ -11,3 +11,7 @@ In the `greeklang/morphology` repository:
 
 1. Build new parser:  `gradle clean && gradle buildStems && gradle fst`
 2. Test new fst:  `fst-mor build/greek/greek.a`
+
+If you're happy with the results:
+
+- copy/paste new entries into a `hmt`-prefixed file  in the github repo (using a web browser)
