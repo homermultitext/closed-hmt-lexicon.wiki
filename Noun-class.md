@@ -14,9 +14,9 @@ Not yet implementend:
 
 ## Second declension nouns
 
-Not yet implemented:
 
-- os_ou
+- os_ou (ex: ἄνθρωπος)
+
 
 ## Third declension nouns
 
