@@ -1,4 +1,5 @@
 
+Within the `greek` directory, places `.csv` files for morphological stems and inflectional rules in the following files system hierarchy:
 
 - stems-csv
     - adjectives
@@ -16,3 +17,6 @@
     - participles
     - verbaladjs
     - conjverbs
+
+
+There is also an `orthography` directory defining the standard Greek orthographic system.  You should not edit this.
