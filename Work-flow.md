@@ -14,4 +14,6 @@ In the `greeklang/morphology` repository:
 
 If you're happy with the results:
 
-- copy/paste new entries into a `hmt`-prefixed file  in the github repo (using a web browser)
+1. copy/paste new entries into a `hmt`-prefixed file  in the github repo (using a web browser)
+2. delete local copy
+3. `git pull` in hmt-lexicon
