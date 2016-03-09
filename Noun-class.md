@@ -20,6 +20,8 @@ Not yet implementend:
 
 ## Third declension nouns
 
+- wn_ontos (ex: δρυψογέρων)
+
 Not yet implemented:
 
 
@@ -41,5 +43,4 @@ Not yet implemented:
 - us_uos
 - w_oos
 - wn_onos
-- wn_ontos
 - wr_oros
