@@ -27,6 +27,7 @@ Not yet implementend:
 - is_nos
 - ma_matos (ex: παιδαγώγημα)
 - os_eos
+- us_uos
 - wn_onos
 - wn_ontos (ex: δρυψογέρων)
 
@@ -43,6 +44,5 @@ Not yet implemented:
 - s_dos
 - s_qos
 - s_tos
-- us_uos
 - w_oos
 - wr_oros
