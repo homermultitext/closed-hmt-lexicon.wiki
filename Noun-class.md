@@ -34,7 +34,8 @@ Noun stems belong to one of the following inflectional classes:
 - us_uos
 - wn_onos (ex: γνώμων)
 - wn_ontos (ex: δρυψογέρων)
-- y_pos
+- y_pos (ex: Ἀιθίοψ)
+
 
 Not yet implemented:
 
