@@ -22,6 +22,7 @@ Noun stems belong to one of the following inflectional classes:
 ## Third declension nouns
 
 - c_gos (ex: λάλαξ)
+- c_kos (ex: βιβλιοφύλαξ)
 - c_ktos (ex: ἄναξ)
 - eus_ews (ex: βασιλεύς)
 - hs_eos (ex: νεῖκος)
@@ -35,9 +36,6 @@ Noun stems belong to one of the following inflectional classes:
 
 Not yet implemented:
 
-
-
-- c_kos
 - gc_ggos
 - is_ews
 - is_idos
