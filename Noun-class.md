@@ -20,6 +20,7 @@ Not yet implementend:
 
 ## Third declension nouns
 
+- c_gos
 - c_ktos (ex: ἄναξ)
 - eus_ews (ex: βασιλεύς)
 - is_ios (ex: μῆνις)
@@ -30,7 +31,7 @@ Not yet implementend:
 Not yet implemented:
 
 
-- c_gos
+
 - c_kos
 - gc_ggos
 - hs_eos
