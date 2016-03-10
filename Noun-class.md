@@ -27,7 +27,7 @@ Not yet implementend:
 - is_ios (ex: μῆνις)
 - is_nos
 - ma_matos (ex: παιδαγώγημα)
-- us_ews
+- us_ews (ex: ἄστυ)
 - us_uos
 - wn_onos
 - wn_ontos (ex: δρυψογέρων)
