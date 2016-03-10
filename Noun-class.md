@@ -19,7 +19,10 @@ Not yet implementend:
 
 
 ## Third declension nouns
+
+- c_ktos
 - is_ios (ex: μῆνις)
+- ma_matos
 - wn_ontos (ex: δρυψογέρων)
 
 Not yet implemented:
@@ -27,13 +30,12 @@ Not yet implemented:
 
 - c_gos
 - c_kos
-- c_ktos
+
 - eus_ews
 - gc_ggos
 - hs_eos
 - is_ews
 - is_idos
-- ma_matos
 - n_nos
 - r_ros
 - s_dos
