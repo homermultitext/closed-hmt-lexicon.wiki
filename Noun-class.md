@@ -30,7 +30,7 @@ Noun stems belong to one of the following inflectional classes:
 - ma_matos (ex: παιδαγώγημα)
 - us_ews (ex: ἄστυ)
 - us_uos
-- wn_onos
+- wn_onos (ex: γνώμων)
 - wn_ontos (ex: δρυψογέρων)
 
 Not yet implemented:
