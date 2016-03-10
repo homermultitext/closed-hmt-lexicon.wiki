@@ -23,7 +23,7 @@ Not yet implementend:
 - c_gos (ex: λάλαξ)
 - c_ktos (ex: ἄναξ)
 - eus_ews (ex: βασιλεύς)
-- hs_eos
+- hs_eos (ex: νεῖκος)
 - is_ios (ex: μῆνις)
 - is_nos
 - ma_matos (ex: παιδαγώγημα)
