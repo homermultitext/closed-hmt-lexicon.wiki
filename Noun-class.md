@@ -5,7 +5,7 @@ Noun stems belong to one of the following inflectional classes:
 - a_hs (ex: θάλαττα)
 - a_as_long (ex: χώρα)
 - a_as_short (ex: μοῖρα)
-- as_ou
+- as_ou (ex: νεανίας)
 - h_hs (ex: φυγή)
 - hs_ou (ex: ψευδοπρεσβυτής)
 
