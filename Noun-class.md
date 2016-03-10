@@ -21,6 +21,7 @@ Not yet implementend:
 ## Third declension nouns
 
 - c_ktos
+- eus_ews (ex: βασιλεύς)
 - is_ios (ex: μῆνις)
 - ma_matos (ex: παιδαγώγημα)
 - wn_ontos (ex: δρυψογέρων)
@@ -31,7 +32,7 @@ Not yet implemented:
 - c_gos
 - c_kos
 
-- eus_ews
+
 - gc_ggos
 - hs_eos
 - is_ews
