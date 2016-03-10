@@ -22,7 +22,7 @@ Not yet implementend:
 
 - c_ktos
 - is_ios (ex: μῆνις)
-- ma_matos
+- ma_matos (ex: παιδαγώγημα)
 - wn_ontos (ex: δρυψογέρων)
 
 Not yet implemented:
