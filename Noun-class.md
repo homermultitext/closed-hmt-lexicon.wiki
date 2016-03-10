@@ -20,7 +20,7 @@ Not yet implementend:
 
 ## Third declension nouns
 
-- c_ktos
+- c_ktos (ex: ἄναξ)
 - eus_ews (ex: βασιλεύς)
 - is_ios (ex: μῆνις)
 - ma_matos (ex: παιδαγώγημα)
