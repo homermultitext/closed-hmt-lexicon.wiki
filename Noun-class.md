@@ -26,6 +26,7 @@ Noun stems belong to one of the following inflectional classes:
 - c_ktos (ex: ἄναξ)
 - eus_ews (ex: βασιλεύς)
 - hs_eos (ex: νεῖκος)
+- gc_ggos (ex: βδελλολάρυγξ)
 - is_ios (ex: μῆνις)
 - is_nos
 - ma_matos (ex: παιδαγώγημα)
@@ -36,7 +37,7 @@ Noun stems belong to one of the following inflectional classes:
 
 Not yet implemented:
 
-- gc_ggos
+
 - is_ews
 - is_idos
 - n_nos
