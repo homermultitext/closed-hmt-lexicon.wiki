@@ -23,10 +23,10 @@ Not yet implementend:
 - c_gos (ex: λάλαξ)
 - c_ktos (ex: ἄναξ)
 - eus_ews (ex: βασιλεύς)
+- hs_eos
 - is_ios (ex: μῆνις)
 - is_nos
 - ma_matos (ex: παιδαγώγημα)
-- os_eos
 - us_ews
 - us_uos
 - wn_onos
