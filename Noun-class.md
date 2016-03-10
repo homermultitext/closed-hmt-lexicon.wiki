@@ -24,6 +24,7 @@ Not yet implementend:
 - eus_ews (ex: βασιλεύς)
 - is_ios (ex: μῆνις)
 - ma_matos (ex: παιδαγώγημα)
+- wn_onos
 - wn_ontos (ex: δρυψογέρων)
 
 Not yet implemented:
@@ -31,8 +32,6 @@ Not yet implemented:
 
 - c_gos
 - c_kos
-
-
 - gc_ggos
 - hs_eos
 - is_ews
@@ -44,5 +43,4 @@ Not yet implemented:
 - s_tos
 - us_uos
 - w_oos
-- wn_onos
 - wr_oros
