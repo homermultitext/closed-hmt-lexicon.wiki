@@ -24,6 +24,7 @@ Not yet implementend:
 - c_ktos (ex: ἄναξ)
 - eus_ews (ex: βασιλεύς)
 - is_ios (ex: μῆνις)
+- is_nos
 - ma_matos (ex: παιδαγώγημα)
 - os_eos
 - wn_onos
