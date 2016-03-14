@@ -1,7 +1,7 @@
 Typical work flow for editors:
 
 
-# *Simplified* workflow for editors:
+# Simplified workflow for editors
 
 
 ## Building a parser
