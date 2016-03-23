@@ -16,7 +16,8 @@ Noun stems belong to one of the following inflectional classes:
 ## Second declension nouns
 
 
-- os_ou (ex: ἄνθρωπος)
+- os_ou (ex: ἄνθρωπος. Fully tested.))
+- ous_ou_ult (ex: νοῦς)
 
 
 ## Third declension nouns
