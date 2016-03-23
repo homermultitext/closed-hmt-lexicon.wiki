@@ -2,11 +2,11 @@ Noun stems belong to one of the following inflectional classes:
 
 ## First declension nouns
 
-- a_hs (ex: θάλαττα)
-- a_as_long (ex: χώρα)
-- a_as_short (ex: μοῖρα)
+- a_hs (ex: θάλαττα. Fully tested.)
+- a_as_long (ex: χώρα. Fully tested.)
+- a_as_short (ex: μοῖρα. Fully tested.)
 - as_ou (ex: νεανίας)
-- h_hs (ex: φυγή)
+- h_hs (ex: φυγή. Fully tested.)
 - hs_ou (ex: ψευδοπρεσβυτής)
 
 
